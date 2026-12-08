@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Nov 17, 2026 at 01:31 PM
--- Server version: 8.4.3
--- PHP Version: 8.3.33
+-- Generation Time: Dec 08, 2026 at 01:08 PM
+-- Server version: 8.0.30
+-- PHP Version: 8.1.10
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -18,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `db_pwd_262250061`
+-- Database: `db_pwd_2622500061`
 --
 
 -- --------------------------------------------------------
@@ -44,11 +44,11 @@ CREATE TABLE `tbl_kontak_2622500061` (
 --
 
 INSERT INTO `tbl_kontak_2622500061` (`id`, `nama`, `email`, `semester`, `tanggal`, `jenis_pesan`, `minat`, `prodi`, `pesan`) VALUES
-(1, 'TITUT GIGI OMPONG', 'TITUT@atmaluhur.ac.id', 2, '2026-11-15', 'saran', 'HTML, CSS', 'SI', 'MATEMATIKA ILMU YANG MEMATIKAAAAAA,JANGAN SAMPAI GAK BELAJAR MATEMATIKA'),
-(6, 'daska besek', 'daska@atmaluhur.ac.id', 2, '2026-11-17', 'saran', 'HTML, CSS', 'SI', 'aku suka dia tapi dia suka yang lain'),
-(7, 'bagus spitank', 'bagus@atmaluhur.ac.id', 2, '2026-11-04', 'saran', 'HTML, CSS', 'SI', 'BAGUS SUKA SPITANK'),
-(8, 'EGY DRAG', 'EGY@atmaluhur.ac.id', 2, '2026-11-03', 'saran', 'HTML, CSS', 'SI', 'EGY TUKANG DRAG'),
-(9, 'PANJI PANJAT PINANG', 'PANJI@atmaluhur.ac.id', 2, '2026-11-10', 'saran', 'HTML, CSS', 'SI', 'PANJI SOSOK ASLI PANJAT POHON');
+(11, 'bagus kacamata', 'baguskacamata@gmail.com', 2, '2026-11-15', 'saran', 'HTML, CSS', 'SI', 'berhasil'),
+(12, 'panji starboy', 'panjistarboy@gmail.com', 2, '2026-11-16', 'saran', 'HTML, CSS', 'SI', 'berhasil'),
+(13, 'egy drag', 'egydrag@gmail.com', 2, '2026-10-17', 'saran', 'HTML, CSS', 'SI', 'berhasil'),
+(14, 'sifa kejora', 'sifakejora@gmail.com', 2, '2026-12-18', 'saran', 'HTML, CSS', 'SI', 'berhasil'),
+(15, 'ria sungli', 'riasungli@gmail.com', 2, '2026-09-19', 'saran', 'HTML, CSS', 'SI', 'berhasil');
 
 --
 -- Indexes for dumped tables
@@ -68,7 +68,7 @@ ALTER TABLE `tbl_kontak_2622500061`
 -- AUTO_INCREMENT for table `tbl_kontak_2622500061`
 --
 ALTER TABLE `tbl_kontak_2622500061`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
